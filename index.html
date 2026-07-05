@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Soul Companion - แอปพลิเคชันเพื่อนคู่คิด</title>
     <style>
+        /* --- 1. ส่วนควบคุมหน้าตาและความสวยงาม (CSS) --- */
         @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap');
         
         * {
@@ -18,23 +19,24 @@
             background-color: #F0F4F8;
             color: #334E68;
             line-height: 1.6;
+            padding: 20px;
         }
 
         header {
             background: linear-gradient(135deg, #B2EBF2 0%, #E1BEE7 100%);
-            padding: 60px 20px;
+            padding: 40px 20px;
             text-align: center;
-            border-bottom-left-radius: 40px;
-            border-bottom-right-radius: 40px;
+            border-radius: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
         }
 
         header h1 {
-            font-size: 2.5rem;
+            font-size: 2.3rem;
             color: #243E56;
             margin-bottom: 10px;
         }
 
-        /* ปุ่มพิเศษ: กดแล้วมีอะไรเกิดขึ้น */
         .btn-hug {
             background-color: #FF4081;
             color: white;
@@ -53,17 +55,28 @@
             transform: scale(1.05);
         }
 
-        .container {
-            max-width: 800px;
-            margin: 40px auto;
-            padding: 0 20px;
+        #hug-alert {
+            display: none;
+            text-align: center;
+            background-color: white;
+            border: 2px dashed #FF4081;
+            padding: 15px;
+            border-radius: 15px;
+            margin-top: 20px;
+            color: #FF4081;
+            font-weight: 600;
+            animation: fadeIn 0.3s;
         }
 
-        /* ส่วนของแผงกดสลับหน้าจอแอป (Interactive Tabs) */
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
         .tabs-container {
             background: white;
-            padding: 20px;
-            border-radius: 20px;
+            padding: 25px;
+            border-radius: 25px;
             box-shadow: 0 4px 15px rgba(0,0,0,0.05);
         }
 
@@ -73,6 +86,7 @@
             overflow-x: auto;
             padding-bottom: 10px;
             margin-bottom: 20px;
+            border-bottom: 2px solid #E4E9F0;
         }
 
         .tab-btn {
@@ -94,19 +108,7 @@
 
         .tab-content {
             display: none;
-            animation: fadeIn 0.5s;
+            padding: 10px 5px;
         }
 
-        .tab-content.active {
-            display: block;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        /* ส่วนแสดงผลหัวใจเด้ง */
-        #hug-alert {
-            display: none;
-            text-align: center;
+        .tab-
